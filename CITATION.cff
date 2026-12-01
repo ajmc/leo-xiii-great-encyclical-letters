@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this text, please cite it as below, and cite the original book as well."
+title: "The Great Encyclical Letters of Pope Leo XIII (Benziger, 1903): a corrected text from five scans"
+type: dataset
+authors:
+  - family-names: McAlorum
+    given-names: Andrew
+    orcid: "https://orcid.org/0009-0001-0877-2043"
+license: CC0-1.0
+repository-code: "https://github.com/ajmc/leo-xiii-great-encyclical-letters"
+url: "https://wayofsaints.com"
+keywords:
+  - Catholic
+  - Leo XIII
+  - transcription
+  - OCR
+  - public domain
+  - digital humanities
