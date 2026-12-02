@@ -1,5 +1,7 @@
 # The Great Encyclical Letters of Pope Leo XIII (Benziger, 1903): a corrected text from five scans
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762099.svg)](https://doi.org/10.5281/zenodo.24762099)
+
 All thirty letters of *The Great Encyclical Letters of Pope Leo XIII*, the standard English collection of his teaching, from *Inscrutabili* (1878) to the review of his pontificate (1902): among them *Rerum Novarum* on the condition of the working classes, *Aeterni Patris*, *Libertas*, *Immortale Dei*, *Providentissimus Deus*, *Satis Cognitum*, *Apostolicae Curae* and *Divinum Illud Munus*.
 
 Prepared by Andrew McAlorum ([ORCID 0009-0001-0877-2043](https://orcid.org/0009-0001-0877-2043)) for [Way of Saints](https://wayofsaints.com), where it can be read a letter at a time.
@@ -78,7 +80,7 @@ Spelling, capitals and punctuation are the book's.
 
 ## How to cite
 
-Use "Cite this repository" on GitHub, or the DOI on the release's Zenodo page. Please cite the original book as
+Use "Cite this repository" on GitHub, or the DOI [10.5281/zenodo.24762099](https://doi.org/10.5281/zenodo.24762099), which always leads to the latest version (this first release, v0.1, is [10.5281/zenodo.24762100](https://doi.org/10.5281/zenodo.24762100)). Please cite the original book as
 well, as given under Source.
 
 ## Corrections
