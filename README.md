@@ -24,7 +24,8 @@ file for software and a plain text file for reading. It can be:
 - built into other projects, as it is on [Way of Saints](https://wayofsaints.com).
 
 The edition, the scans and every step of the method are recorded below, so the text can be checked against the
-page and its limits are known. It is released under CC0, so anyone may use it for any purpose.
+page and its limits are known. It is released under CC BY 4.0, so anyone may use it
+for any purpose, with credit.
 
 **Other copies online.** Wikisource is transcribing the same book ([Index:The Great Encyclical Letters of Pope Leo XIII.djvu](https://en.wikisource.org/wiki/Index:The_Great_Encyclical_Letters_of_Pope_Leo_XIII.djvu)). In December 2026, of its 602 pages, 29 were validated, 321 proofread and 242 not yet proofread. This text covers the whole book at once and may help finish that work. The translations on the Vatican's website are later and are not in the public domain.
 
@@ -94,5 +95,7 @@ Corrections are welcome as an issue or a pull request. Please give the letter an
 
 ## Licence
 
-The book is in the public domain. This text is released under CC0 1.0 (see `LICENSE`): you may use it for any
-purpose without asking. A credit and a link to https://wayofsaints.com are welcome.
+The book is in the public domain.
+This text is released under CC BY 4.0 (see `LICENSE`): you may use it for any purpose, commercial use
+included, provided you credit Andrew McAlorum (citing the DOI) and say if you changed it. Versions released before
+December 2026 were CC0 1.0 and stay so.
